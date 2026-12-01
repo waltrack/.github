@@ -25,6 +25,21 @@ curl -G https://www.waltrack.dev/api/v1/history \
   --data-urlencode "item_id=17835006350"
 ```
 
+### Official SDKs
+
+Use Waltrack from your own language with a typed client:
+
+| SDK | Package | Install |
+| --- | --- | --- |
+| Node.js | [`@waltrack/sdk`](https://www.npmjs.com/package/@waltrack/sdk) | `npm install @waltrack/sdk` |
+| Python | [`waltrack`](https://pypi.org/project/waltrack/) | `pip install waltrack` |
+| Go | [`waltrack-go`](https://pkg.go.dev/github.com/waltrack/waltrack-go) | `go get github.com/waltrack/waltrack-go` |
+| .NET | [`Waltrack`](https://www.nuget.org/packages/Waltrack) | `dotnet add package Waltrack` |
+| Ruby | [`waltrack`](https://rubygems.org/gems/waltrack) | `gem install waltrack` |
+| PHP | [`waltrack/sdk`](https://packagist.org/packages/waltrack/sdk) | `composer require waltrack/sdk` |
+| Java | [`waltrack-java`](https://github.com/waltrack/waltrack-java) | build from source, see its README |
+| CLI | [`@waltrack/cli`](https://www.npmjs.com/package/@waltrack/cli) | `npm install -g @waltrack/cli` |
+| MCP server | [`@waltrack/mcp`](https://www.npmjs.com/package/@waltrack/mcp) | `npx -y @waltrack/mcp` |
 
 ### Repositories
 
